@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Beranda - Transaksi Pintar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 900px;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        /* Hero Section Beranda */
+        .welcome-hero {
+            text-align: center;
+            padding: 20px 10px 30px;
+            border-bottom: 2px solid #e2e8f0;
+            margin-bottom: 30px;
+        }
+
+        .welcome-hero .icon-main {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #1e293b;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .welcome-hero p {
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h3 {
+            color: #0ea5e9;
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        /* Grid Alur Langkah Penggunaan */
+        .step-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .step-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border-color: #cbd5e1;
+        }
+
+        .step-number {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            font-weight: bold;
+            font-size: 14px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content h4 {
+            color: #1e293b;
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .step-content p {
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .step-content em {
+            color: #0ea5e9;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Responsivitas untuk Smartphone */
+        @media (max-width: 768px) {
+            .step-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .page {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <div class="welcome-hero">
+            <div class="icon-main">💼</div>
+            <h2>Beranda Aplikasi</h2>
+            <p>Selamat datang di sistem manajemen <strong>Transaksi Pintar</strong>. Aplikasi pembukuan digital modern untuk efisiensi finansial Anda.</p>
+        </div>
+
+        <h3>Alur Pengoperasian Sistem</h3>
+        
+        <div class="step-grid">
+            
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Autentikasi Pengguna</h4>
+                    <p>Silakan menuju ke halaman <em>Login</em> terlebih dahulu menggunakan kredensial akun demo yang tersedia.</p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Pencatatan Finansial</h4>
+                    <p>Masuk ke halaman <em>Transaksi</em> untuk menginput data pengeluaran atau pemasukan baru Anda.</p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Penyimpanan Log Dinamis</h4>
+                    <p>Simpan formulir data untuk menambahkan riwayat transaksi ke dalam tabel secara lokal dan realtime.</p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Informasi Developer</h4>
+                    <p>Periksa tab <em>Profil</em> untuk melihat spesifikasi detail serta berkas data pengembang aplikasi web ini.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
